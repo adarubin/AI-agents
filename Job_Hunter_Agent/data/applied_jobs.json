@@ -9947,6 +9947,25 @@
     "title": "Staff Data Scientist- Foundation Models",
     "url": "https://www.riskified.com/careers/job-description/?gh_jid=8944628002"
   },
+  "greenhouse:8957965002": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "riskified",
+    "experience_gaps": [
+      "4+ years of hands-on software engineering experience building production backend or data systems",
+      "Proven experience with large-scale data processing (Apache Spark) and MLOps platforms"
+    ],
+    "first_seen": "2026-11-29T14:47:00.037543+00:00",
+    "last_action": "2026-11-29T14:47:00.037555+00:00",
+    "location": "Tel Aviv",
+    "policy_version": 2,
+    "reason": "This role is focused on MLOps, data engineering, and platform infrastructure rather than algorithm or model development in computer vision, robotics, or deep learning. It falls outside the candidate's core target role families.",
+    "red_flags": [],
+    "score": 3.0,
+    "status": "discarded",
+    "title": "Senior Machine Learning Engineer",
+    "url": "https://www.riskified.com/careers/job-description/?gh_jid=8957965002"
+  },
   "lever:01ee26ae-76e5-41df-a5d1-d03dbb88ac36": {
     "company": "waabi",
     "first_seen": "2026-10-09T12:56:23.921626+00:00",
