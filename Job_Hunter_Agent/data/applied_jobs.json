@@ -3832,6 +3832,24 @@
     "title": "Algorithm Engineer",
     "url": "https://www.comeet.com/jobs/maytronics/E3.008/algorithm-engineer/D5.A63"
   },
+  "dorked:comeet:Mentee Robotics:00.67F": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "Mentee Robotics",
+    "experience_gaps": [
+      "Role asks for 5+ years of practical experience implementing classical and modern SLAM systems; candidate has ~3 years of robotics experience."
+    ],
+    "first_seen": "2026-12-03T05:59:06.959372+00:00",
+    "last_action": "2026-12-03T05:59:06.959384+00:00",
+    "location": "Herzliya, Israel",
+    "policy_version": 2,
+    "reason": "Strong match for the candidate's robotics and perception background on humanoid platforms, despite requiring 5+ years of SLAM experience.",
+    "red_flags": [],
+    "score": 8.0,
+    "status": "manual_lead",
+    "title": "SLAM Algorithm Engineer",
+    "url": "https://www.comeet.com/jobs/mentee_robotics/6A.002/slam-algorithm-engineer/00.67F"
+  },
   "dorked:comeet:Mentee Robotics:37.47B": {
     "apply_error": null,
     "bail_reason": null,
@@ -4877,6 +4895,24 @@
     "title": "RINSE | REMOTE (US or Canada) or San Francisco, Los Angeles, Chicago, Boston, New York City, New Jersey, Seattle, Austin",
     "url": "https://news.ycombinator.com/item?id=49927692"
   },
+  "dorked:mobileye:00.67F": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "Mobileye",
+    "experience_gaps": [
+      "Role asks for 5+ years of practical experience implementing classical and modern SLAM systems; candidate has ~3 years of robotics experience."
+    ],
+    "first_seen": "2026-12-03T05:59:06.959411+00:00",
+    "last_action": "2026-12-03T05:59:06.959412+00:00",
+    "location": "Herzliya",
+    "policy_version": 2,
+    "reason": "Duplicate posting for Mentee Robotics SLAM Engineer; offers strong technical alignment with robotics and perception despite seniority stretch.",
+    "red_flags": [],
+    "score": 8.0,
+    "status": "manual_lead",
+    "title": "SLAM Algorithm Engineer",
+    "url": "https://careers.mobileye.com/jobs/slam-algorithm-engineer/00.67F"
+  },
   "dorked:mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837": {
     "apply_error": null,
     "bail_reason": null,
@@ -4933,6 +4969,22 @@
     "status": "manual_lead",
     "title": "Algorithm Researcher \u2013 Autonomous Driving (CTO Group)",
     "url": "https://careers.mobileye.com/jobs/algorithm-researcher-autonomous-driving-cto-group/055a3a86-a6d4-42ae-a09c-8adb41c5b383"
+  },
+  "dorked:mobileye:06289ebe-d521-4dcd-81a8-a1b388367ecd": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "Mobileye",
+    "experience_gaps": [],
+    "first_seen": "2026-12-03T05:59:06.959390+00:00",
+    "last_action": "2026-12-03T05:59:06.959391+00:00",
+    "location": "Ramat Gan",
+    "policy_version": 2,
+    "reason": "Exceptional alignment with the candidate's background in control algorithms, robotics, and electromechanical integration.",
+    "red_flags": [],
+    "score": 9.0,
+    "status": "manual_lead",
+    "title": "Control Algorithms Engineer",
+    "url": "https://careers.mobileye.com/jobs/control-algorithms-engineer/06289ebe-d521-4dcd-81a8-a1b388367ecd"
   },
   "dorked:mobileye:0786ba33-80e3-4c34-a25f-44b4c5d49723": {
     "apply_error": null,
@@ -5451,6 +5503,25 @@
     "title": "Experienced Software Engineer - Data Systems & Tools",
     "url": "https://careers.mobileye.com/jobs/experienced-software-engineer-data-systems-tools/78d2b642-98cd-4eeb-893f-3662c46ae13c"
   },
+  "dorked:mobileye:7953d28e-5ad5-4fa8-b59b-320ffd41c0cf": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "Mobileye",
+    "experience_gaps": [
+      "Requires 2+ years (of hands-on experience developing deep learning algorithms); documented years_professional_ml=1",
+      "Requires 2+ years of hands-on deep learning development and a completed advanced degree (M.Sc. or Ph.D.)."
+    ],
+    "first_seen": "2026-12-03T05:59:06.959402+00:00",
+    "last_action": "2026-12-03T05:59:06.959403+00:00",
+    "location": "Ramat Gan",
+    "policy_version": 2,
+    "reason": "Senior deep learning role requiring a completed advanced degree and professional DL experience beyond the candidate's current tenure.",
+    "red_flags": [],
+    "score": 5.0,
+    "status": "discarded",
+    "title": "Senior Deep Learning Algorithm Engineer \u2013 Sensing Group",
+    "url": "https://careers.mobileye.com/jobs/senior-deep-learning-algorithm-engineer-sensing-group/7953d28e-5ad5-4fa8-b59b-320ffd41c0cf"
+  },
   "dorked:mobileye:7E.956": {
     "apply_error": null,
     "bail_reason": null,
@@ -5615,6 +5686,24 @@
     "title": "Senior Deep Learning Software Engineer",
     "url": "https://careers.mobileye.com/jobs/senior-deep-learning-software-engineer/9df72c7f-8ae9-420c-a024-c9a3f1cf2998"
   },
+  "dorked:mobileye:a5f9e2a7-0642-4bfd-8d00-25730788a521": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "Mobileye",
+    "experience_gaps": [
+      "Role requires an M.Sc.; candidate's M.Sc. is in progress (expected March 2027)."
+    ],
+    "first_seen": "2026-12-03T05:59:06.959394+00:00",
+    "last_action": "2026-12-03T05:59:06.959395+00:00",
+    "location": "Jerusalem",
+    "policy_version": 2,
+    "reason": "Good topical match for deep learning and computer vision, though the role explicitly requires a completed M.Sc. which the candidate is currently pursuing.",
+    "red_flags": [],
+    "score": 6.0,
+    "status": "manual_lead",
+    "title": "Deep Learning Algorithm Engineer \u2013 Sensing Group (Temporary Position)",
+    "url": "https://careers.mobileye.com/jobs/deep-learning-algorithm-engineer-sensing-group-temporary-position/a5f9e2a7-0642-4bfd-8d00-25730788a521"
+  },
   "dorked:mobileye:ac5f0c5c-3652-478e-aa66-783f70af24b7": {
     "apply_error": null,
     "bail_reason": null,
@@ -5650,6 +5739,25 @@
     "status": "manual_lead",
     "title": "Senior Computer Vision Data Engineer",
     "url": "https://careers.mobileye.com/jobs/senior-computer-vision-data-engineer/ade97368-7948-4dbb-a574-1268ad41cbf0"
+  },
+  "dorked:mobileye:ae850c97-bb95-431d-ad86-591855ac5f63": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "Mobileye",
+    "experience_gaps": [
+      "Requires 2+ years (of hands-on experience developing deep learning algorithms); documented years_professional_ml=1",
+      "Requires 2+ years of hands-on deep learning development and a completed advanced degree (M.Sc. or Ph.D.)."
+    ],
+    "first_seen": "2026-12-03T05:59:06.959407+00:00",
+    "last_action": "2026-12-03T05:59:06.959408+00:00",
+    "location": "Jerusalem",
+    "policy_version": 2,
+    "reason": "Identical senior DL role requiring completed advanced degree and professional experience tenure gaps.",
+    "red_flags": [],
+    "score": 5.0,
+    "status": "discarded",
+    "title": "Senior Deep Learning Algorithm Engineer \u2013 Sensing Group",
+    "url": "https://careers.mobileye.com/jobs/senior-deep-learning-algorithm-engineer-sensing-group/ae850c97-bb95-431d-ad86-591855ac5f63"
   },
   "dorked:mobileye:aed812a3-0f66-4ec1-baf9-a0bbb4e9c8d2": {
     "apply_error": null,
@@ -5986,6 +6094,24 @@
     "status": "discarded",
     "title": "Deep Learning Researcher",
     "url": "https://careers.mobileye.com/jobs/deep-learning-researcher/e8c3725e-4403-4982-a458-587c6fa25b8f"
+  },
+  "dorked:mobileye:eb428a41-16a8-43b4-9ef9-6eea2153c974": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "Mobileye",
+    "experience_gaps": [
+      "Role requires an M.Sc.; candidate's M.Sc. is in progress (expected March 2027)."
+    ],
+    "first_seen": "2026-12-03T05:59:06.959398+00:00",
+    "last_action": "2026-12-03T05:59:06.959399+00:00",
+    "location": "Ramat Gan",
+    "policy_version": 2,
+    "reason": "Matches the deep learning and computer vision interest, but shares the M.Sc. education requirement constraint.",
+    "red_flags": [],
+    "score": 6.0,
+    "status": "manual_lead",
+    "title": "Deep Learning Algorithm Engineer \u2013 Sensing Group (Temporary Position)",
+    "url": "https://careers.mobileye.com/jobs/deep-learning-algorithm-engineer-sensing-group-temporary-position/eb428a41-16a8-43b4-9ef9-6eea2153c974"
   },
   "dorked:mobileye:f3de4dd1-fed7-4d16-825a-562746ccfe79": {
     "apply_error": null,
