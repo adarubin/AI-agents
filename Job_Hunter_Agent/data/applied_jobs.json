@@ -5207,6 +5207,24 @@
     "title": "Experienced Deep Learning Optimization Engineer- Compilers Team",
     "url": "https://careers.mobileye.com/jobs/experienced-deep-learning-optimization-engineer-compilers-team/2da0a061-36d1-4c97-b45e-17aee11fb49b"
   },
+  "dorked:mobileye:321986fe-7c0c-4373-a33c-5c487cf4ed35": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "Mobileye",
+    "experience_gaps": [],
+    "first_seen": "2026-12-06T14:55:10.701438+00:00",
+    "last_action": "2026-12-06T14:55:10.701458+00:00",
+    "location": "Ramat Gan",
+    "policy_version": 2,
+    "reason": "Requires a completed advanced degree; candidate M.Sc. is in progress: M.Sc. in Computer Science, Electrical Engineering, Mathematics, or a related field.",
+    "red_flags": [
+      "Requires a completed advanced degree; candidate M.Sc. is in progress: M.Sc. in Computer Science, Electrical Engineering, Mathematics, or a related field."
+    ],
+    "score": 0,
+    "status": "discarded",
+    "title": "Deep Learning Algorithm Team Lead - Object Perception",
+    "url": "https://careers.mobileye.com/jobs/deep-learning-algorithm-team-lead-object-perception/321986fe-7c0c-4373-a33c-5c487cf4ed35"
+  },
   "dorked:mobileye:331ce77a-8179-444a-924c-189f131afd50": {
     "apply_error": null,
     "bail_reason": null,
@@ -5484,6 +5502,24 @@
     "status": "discarded",
     "title": "Senior AI Researcher - Visual GenAI",
     "url": "https://careers.mobileye.com/jobs/senior-ai-researcher-visual-genai/73a651f5-963c-447d-b0ae-b6c9ee06f684"
+  },
+  "dorked:mobileye:7549de64-64d6-4c80-bdd2-01a6dc8f67f0": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "Mobileye",
+    "experience_gaps": [],
+    "first_seen": "2026-12-06T14:55:10.701464+00:00",
+    "last_action": "2026-12-06T14:55:10.701466+00:00",
+    "location": "Jerusalem",
+    "policy_version": 2,
+    "reason": "Requires a completed advanced degree; candidate M.Sc. is in progress: M.Sc. in Computer Science, Electrical Engineering, Mathematics, or a related field.",
+    "red_flags": [
+      "Requires a completed advanced degree; candidate M.Sc. is in progress: M.Sc. in Computer Science, Electrical Engineering, Mathematics, or a related field."
+    ],
+    "score": 0,
+    "status": "discarded",
+    "title": "Deep Learning Algorithm Team Lead - Object Perception",
+    "url": "https://careers.mobileye.com/jobs/deep-learning-algorithm-team-lead-object-perception/7549de64-64d6-4c80-bdd2-01a6dc8f67f0"
   },
   "dorked:mobileye:78d2b642-98cd-4eeb-893f-3662c46ae13c": {
     "apply_error": null,
