@@ -6491,6 +6491,42 @@
     "title": "Distinguished AI Researcher, Advanced Development Engineer",
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/Distinguished-AI-Researcher--Advanced-Development-Engineer_JR2029061"
   },
+  "dorked:workday:NVIDIA:JR2029286": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "NVIDIA",
+    "experience_gaps": [
+      "Requires 15+ years of relevant experience (candidate has 6 years total professional experience)."
+    ],
+    "first_seen": "2026-12-07T18:06:09.465844+00:00",
+    "last_action": "2026-12-07T18:06:09.465858+00:00",
+    "location": "Israel, Yokneam",
+    "policy_version": 2,
+    "reason": "This role is a Distinguished/Principal level position requiring 15+ years of experience and enterprise data architecture leadership, which heavily exceeds the candidate's professional experience profile.",
+    "red_flags": [],
+    "score": 2.0,
+    "status": "discarded",
+    "title": "Principal Data Analytics and Machine Learning Engineer",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Principal-Data-Analytics-and-Machine-Learning-Engineer_JR2029286"
+  },
+  "dorked:workday:NVIDIA:JR2029852": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "NVIDIA",
+    "experience_gaps": [
+      "Requires 2+ years of experience in hardware architecture or DL performance analysis."
+    ],
+    "first_seen": "2026-12-07T18:06:09.465867+00:00",
+    "last_action": "2026-12-07T18:06:09.465869+00:00",
+    "location": "Israel, Yokneam",
+    "policy_version": 2,
+    "reason": "The role focuses on deep learning, GPU computing, and workload analysis for autonomous machines and AI hardware architecture, aligning well with the candidate's background in machine learning and deep learning fundamentals.",
+    "red_flags": [],
+    "score": 8.0,
+    "status": "manual_lead",
+    "title": "Hardware Architect, Deep Learning GPU and System",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Hardware-Architect--Deep-Learning-GPU-and-System_JR2029852"
+  },
   "greenhouse:4282118005": {
     "company": "scaleai",
     "first_seen": "2026-09-03T22:41:47.602374+00:00",
