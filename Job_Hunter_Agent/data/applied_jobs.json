@@ -6091,6 +6091,24 @@
     "title": "Data Science Product Lead - Algorithms Division",
     "url": "https://careers.mobileye.com/jobs/data-science-product-lead-algorithms-division/e0c886ae-e178-4c78-b59c-4a20a70a1048"
   },
+  "dorked:mobileye:e5df7d3b-9f4f-410d-a399-4afe1855b5ef": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "Mobileye",
+    "experience_gaps": [
+      "Requires 4+ years of hands-on modern C++ and Linux software engineering experience"
+    ],
+    "first_seen": "2026-12-08T17:29:27.530072+00:00",
+    "last_action": "2026-12-08T17:29:27.530083+00:00",
+    "location": "Haifa",
+    "policy_version": 2,
+    "reason": "This role is centered on C++ platform bring-up, infrastructure, and CI/CD tools rather than core machine learning, computer vision, or robotics algorithm development.",
+    "red_flags": [],
+    "score": 3.0,
+    "status": "discarded",
+    "title": "Experienced C++ Software Developer",
+    "url": "https://careers.mobileye.com/jobs/experienced-c-software-developer/e5df7d3b-9f4f-410d-a399-4afe1855b5ef"
+  },
   "dorked:mobileye:e85566dc-9827-4058-a1d2-cc6a63f7e286": {
     "apply_error": null,
     "bail_reason": null,
