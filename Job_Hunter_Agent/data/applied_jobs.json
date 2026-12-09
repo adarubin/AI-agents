@@ -5961,6 +5961,26 @@
     "title": "Reinforcement Learning Researcher | Learned-Policy Group",
     "url": "https://careers.mobileye.com/jobs/reinforcement-learning-researcher-learnedpolicy-group/c980d794-a1c8-41c3-ae2c-730e1260831e"
   },
+  "dorked:mobileye:ce22c16f-c334-44d8-b90d-42605528f676": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "Mobileye",
+    "experience_gaps": [
+      "Requires 8+ years (of hands-on experience developing computer vision and deep learning systems); documented years_professional_ml=1",
+      "Requires 8+ years of hands-on experience in computer vision and deep learning (candidate has 1 year professional ML experience)",
+      "Requires completed M.Sc. (candidate's M.Sc. is currently in progress)"
+    ],
+    "first_seen": "2026-12-09T19:44:18.782114+00:00",
+    "last_action": "2026-12-09T19:44:18.782126+00:00",
+    "location": "Jerusalem",
+    "policy_version": 2,
+    "reason": "Strong alignment with target domains in deep learning-based perception, 3D scene understanding, and computer vision for autonomous driving. While this expert-level role requires significantly more years of CV/DL experience than documented, it serves as a high-overlap stretch opportunity.",
+    "red_flags": [],
+    "score": 7.5,
+    "status": "manual_lead",
+    "title": "Algorithm Engineer Senior Technical Expert - Objects Perception",
+    "url": "https://careers.mobileye.com/jobs/algorithm-engineer-senior-technical-expert-objects-perception/ce22c16f-c334-44d8-b90d-42605528f676"
+  },
   "dorked:mobileye:cf198663-8759-4f08-96c3-e564aca85d8d": {
     "apply_error": null,
     "bail_reason": null,
