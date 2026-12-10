@@ -5740,6 +5740,24 @@
     "title": "Deep Learning Algorithm Engineer \u2013 Sensing Group (Temporary Position)",
     "url": "https://careers.mobileye.com/jobs/deep-learning-algorithm-engineer-sensing-group-temporary-position/a5f9e2a7-0642-4bfd-8d00-25730788a521"
   },
+  "dorked:mobileye:a74942f9-c906-4a98-84ed-7ddb35b8acab": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "Mobileye",
+    "experience_gaps": [
+      "3+ years of Python development experience in algorithmic environments"
+    ],
+    "first_seen": "2026-12-10T21:39:51.272419+00:00",
+    "last_action": "2026-12-10T21:39:51.272431+00:00",
+    "location": "Jerusalem",
+    "policy_version": 2,
+    "reason": "While the role is within Mobileye's mapping and localization department, it focuses primarily on algorithm validation tools and test infrastructure rather than core CV/ML or robotics algorithm development.",
+    "red_flags": [],
+    "score": 4.0,
+    "status": "discarded",
+    "title": "Algorithm Validation Software Engineer",
+    "url": "https://careers.mobileye.com/jobs/algorithm-validation-software-engineer/a74942f9-c906-4a98-84ed-7ddb35b8acab"
+  },
   "dorked:mobileye:ac5f0c5c-3652-478e-aa66-783f70af24b7": {
     "apply_error": null,
     "bail_reason": null,
