@@ -5703,6 +5703,24 @@
     "title": "Reinforcement Learning Researcher | Learned-Policy Group",
     "url": "https://careers.mobileye.com/jobs/reinforcement-learning-researcher-learnedpolicy-group/998b921e-04c5-4aef-b86d-1c13d518e53c"
   },
+  "dorked:mobileye:9b31145e-cb92-4a5d-90e5-a31b40ea20bf": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "Mobileye",
+    "experience_gaps": [],
+    "first_seen": "2026-12-14T23:56:52.584145+00:00",
+    "last_action": "2026-12-14T23:56:52.584154+00:00",
+    "location": "Jerusalem",
+    "policy_version": 2,
+    "reason": "Requires a completed advanced degree; candidate M.Sc. is in progress: M.Sc . or Ph.D. researching the field of Computer Vision, Deep Learning, or Machine Learning.",
+    "red_flags": [
+      "Requires a completed advanced degree; candidate M.Sc. is in progress: M.Sc . or Ph.D. researching the field of Computer Vision, Deep Learning, or Machine Learning."
+    ],
+    "score": 0,
+    "status": "discarded",
+    "title": "Deep Learning Algorithm Developer - Ground Truth",
+    "url": "https://careers.mobileye.com/jobs/deep-learning-algorithm-developer-ground-truth/9b31145e-cb92-4a5d-90e5-a31b40ea20bf"
+  },
   "dorked:mobileye:9df72c7f-8ae9-420c-a024-c9a3f1cf2998": {
     "apply_error": null,
     "bail_reason": null,
@@ -6034,6 +6052,24 @@
     "status": "discarded",
     "title": "Reinforcement Learning Researcher | Learned-Policy Group",
     "url": "https://careers.mobileye.com/jobs/reinforcement-learning-researcher-learnedpolicy-group/cfd0e9f7-d62e-408b-90e5-91d3046d130e"
+  },
+  "dorked:mobileye:d05cdebd-2ff7-4029-8e61-616de8135b91": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "Mobileye",
+    "experience_gaps": [
+      "Requires senior-level experience in production ML inference and large-scale distributed data systems beyond candidate's 1 year of ML experience"
+    ],
+    "first_seen": "2026-12-14T23:56:52.584162+00:00",
+    "last_action": "2026-12-14T23:56:52.584163+00:00",
+    "location": "Ramat Gan",
+    "policy_version": 2,
+    "reason": "Strong alignment with autonomous driving policy and ML model inference at Mobileye. High technical overlap with physical AI and robotics algorithms, though the responsibilities lean toward production inference and data systems.",
+    "red_flags": [],
+    "score": 7.5,
+    "status": "manual_lead",
+    "title": "Senior Algorithm Engineer \u2013 ML Inference and Data Systems",
+    "url": "https://careers.mobileye.com/jobs/senior-algorithm-engineer-ml-inference-and-data-systems/d05cdebd-2ff7-4029-8e61-616de8135b91"
   },
   "dorked:mobileye:d1b15808-b89c-4b61-b329-438963133015": {
     "apply_error": null,
