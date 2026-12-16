@@ -5521,6 +5521,24 @@
     "title": "Deep Learning Algorithm Team Lead - Object Perception",
     "url": "https://careers.mobileye.com/jobs/deep-learning-algorithm-team-lead-object-perception/7549de64-64d6-4c80-bdd2-01a6dc8f67f0"
   },
+  "dorked:mobileye:759d73fc-b558-427e-821a-6858137efee7": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "Mobileye",
+    "experience_gaps": [
+      "Requires 2+ years of hands-on software development in Python specifically for tooling and platform infrastructure."
+    ],
+    "first_seen": "2026-12-16T16:43:10.955035+00:00",
+    "last_action": "2026-12-16T16:43:10.955045+00:00",
+    "location": "Jerusalem",
+    "policy_version": 2,
+    "reason": "This is a temporary software development infrastructure and tooling role focused on annotation pipelines rather than core AI/CV algorithm development or robotics. While the candidate matches the Python requirement and has a B.Sc. in engineering, the role is predominantly application and tooling development.",
+    "red_flags": [],
+    "score": 3.0,
+    "status": "discarded",
+    "title": "Software Developer (Development Infrastructure) - Temporary Position",
+    "url": "https://careers.mobileye.com/jobs/software-developer-development-infrastructure-temporary-position/759d73fc-b558-427e-821a-6858137efee7"
+  },
   "dorked:mobileye:78d2b642-98cd-4eeb-893f-3662c46ae13c": {
     "apply_error": null,
     "bail_reason": null,
