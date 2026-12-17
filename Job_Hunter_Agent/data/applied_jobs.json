@@ -5373,6 +5373,24 @@
     "title": "Experienced Deep Learning Algorithm Developer - Road Team",
     "url": "https://careers.mobileye.com/jobs/experienced-deep-learning-algorithm-developer-road-team/48df21e2-84dd-42e7-9d55-f4121d444df8"
   },
+  "dorked:mobileye:4fc5e86f-bbb1-49f3-8e80-26701a41f106": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "Mobileye",
+    "experience_gaps": [
+      "Requires experience leading project execution and product initiatives across multiple technical teams"
+    ],
+    "first_seen": "2026-12-17T12:08:59.218974+00:00",
+    "last_action": "2026-12-17T12:08:59.218988+00:00",
+    "location": "Ramat Gan",
+    "policy_version": 2,
+    "reason": "This is an execution and project management role focused on team coordination, metrics, and roadmaps rather than hands-on algorithm or model development. Although it works alongside a 3D perception team, it does not align with the candidate's target hands-on R&D role families.",
+    "red_flags": [],
+    "score": 3.0,
+    "status": "discarded",
+    "title": "Execution Manager for 3D Perception",
+    "url": "https://careers.mobileye.com/jobs/execution-manager-for-3d-perception/4fc5e86f-bbb1-49f3-8e80-26701a41f106"
+  },
   "dorked:mobileye:5b373ab2-fb86-4ce5-a393-5d838e28b2c4": {
     "apply_error": null,
     "bail_reason": null,
