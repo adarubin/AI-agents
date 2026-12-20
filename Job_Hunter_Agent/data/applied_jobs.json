@@ -3701,6 +3701,24 @@
     "title": "Algorithm Developer",
     "url": "https://www.comeet.com/jobs/exodigo/89.005/algorithm-developer/EF.273"
   },
+  "dorked:comeet:Imagry:22.77D": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "Imagry",
+    "experience_gaps": [
+      "Requires senior-level experience in autonomous driving/motion planning and C++ production model deployment. Candidate has M.Sc. in progress rather than completed."
+    ],
+    "first_seen": "2026-12-20T16:34:18.708818+00:00",
+    "last_action": "2026-12-20T16:34:18.708819+00:00",
+    "location": "Haifa, Israel, Israel",
+    "policy_version": 2,
+    "reason": "Outstanding technical alignment with autonomous driving motion planning, deep learning trajectory forecasting, C++ production deployment, and robotics control systems.",
+    "red_flags": [],
+    "score": 9.0,
+    "status": "manual_lead",
+    "title": "Sr. Algorithm Engineer, Motion Planning",
+    "url": "https://www.comeet.com/jobs/imagry/B7.00F/sr_-algorithm-engineer-motion-planning/22.77D"
+  },
   "dorked:comeet:Immunai:7E.572": {
     "apply_error": null,
     "bail_reason": null,
@@ -3741,6 +3759,24 @@
     "status": "discarded",
     "title": "Senior ML Infra Engineer",
     "url": "https://www.comeet.com/jobs/immunai/37.009/senior-ml-infra-engineer/90.F67"
+  },
+  "dorked:comeet:Immunai:D0.778": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "Immunai",
+    "experience_gaps": [
+      "Requires 5+ years of professional software engineering experience with deep practical experience deploying LLM/agentic systems in production."
+    ],
+    "first_seen": "2026-12-20T16:34:18.708799+00:00",
+    "last_action": "2026-12-20T16:34:18.708811+00:00",
+    "location": "Ramat Gan, Israel",
+    "policy_version": 2,
+    "reason": "The role focuses on LLM orchestration, agentic data curation, and backend data engineering rather than the candidate's target domains of robotics, computer vision, physical AI, or core deep learning models.",
+    "red_flags": [],
+    "score": 3.0,
+    "status": "discarded",
+    "title": "Senior AI Engineer \u2013 Agentic Data Systems",
+    "url": "https://www.comeet.com/jobs/immunai/37.009/senior-ai-engineer--agentic-data-systems/D0.778"
   },
   "dorked:comeet:Immunai:F2.F61": {
     "apply_error": null,
