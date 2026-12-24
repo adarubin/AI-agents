@@ -3683,6 +3683,25 @@
     "title": "AI Algorithms Engineer",
     "url": "https://www.comeet.com/jobs/exodigo/89.005/ai-algorithms-engineer/9E.074"
   },
+  "dorked:comeet:Exodigo:C6.770": {
+    "apply_error": null,
+    "bail_reason": null,
+    "company": "Exodigo",
+    "experience_gaps": [
+      "Requires 4+ years (of industry experience developing computer vision and machine learning algorithms); documented years_professional_ml=1",
+      "Requires 4+ years of industry experience developing computer vision and machine learning algorithms"
+    ],
+    "first_seen": "2026-12-24T12:59:33.335751+00:00",
+    "last_action": "2026-12-24T12:59:33.335766+00:00",
+    "location": "Tel Aviv, Israel, Israel",
+    "policy_version": 2,
+    "reason": "This role is a strong match for target Computer Vision and Deep Learning families, focusing on 2D-to-3D geometric reasoning and visual perception in Israel. The candidate meets the educational requirements, though 4+ years of dedicated CV/ML experience is an experience stretch gap.",
+    "red_flags": [],
+    "score": 8.5,
+    "status": "manual_lead",
+    "title": "Computer Vision Engineer",
+    "url": "https://www.comeet.com/jobs/exodigo/89.005/computer-vision-engineer/C6.770"
+  },
   "dorked:comeet:Exodigo:EF.273": {
     "apply_error": null,
     "bail_reason": null,
